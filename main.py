@@ -1,3 +1,9 @@
+"""One home recipe line: tomato egg noodles and their single trick.
+
+Scallion oil first, eggs before tomatoes, and patience while the
+sauce turns brick-red. That is the whole taste of home.
+"""
+
 import os
 
 ENTRY = "Mom's tomato egg noodles: fry the eggs first in scallion oil, then let the tomato sauce bubble until it turns brick-red — that two-minute patience is the whole taste of home."
